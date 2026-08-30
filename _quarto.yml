@@ -1,0 +1,15 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.ipynb
+
+website:
+  title: DataViz with Agents
+
+format:
+  html:
+    toc: true
+
+execute:
+  enabled: false

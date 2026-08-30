@@ -32,6 +32,7 @@
 ## GitHub Pages publishing
 
 - Create and maintain a `gh-pages` branch for the published static site.
-- Publish rendered notebook output to GitHub Pages from the `gh-pages` branch.
+- Convert Marimo notes to Jupyter notebooks before rendering for publication.
+- Render and publish the site to the `gh-pages` branch with Quarto's GitHub Pages publish action.
 - Before publishing, verify that the rendered page displays both its plot and its data table.
 - Build data tables with the `great_tables` package and ensure the rendered Great Tables output is visible in the published page.
