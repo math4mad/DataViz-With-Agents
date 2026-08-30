@@ -52,7 +52,7 @@ def _(density, grid_axis, marginal_density, plt, projection_scale, x_grid, y_gri
         alpha=0.9,
     )
     plot_axis.plot(
-        np.full_like(grid_axis, 4.0),
+        np.full_like(grid_axis, -4.0),
         grid_axis,
         marginal_density * projection_scale,
         color="#e76f51",
