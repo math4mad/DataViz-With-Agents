@@ -1,0 +1,5 @@
+great-tables==0.24.0
+marimo==0.24.0
+matplotlib==3.11.1
+numpy==2.5.2
+polars==1.44.1
