@@ -73,7 +73,7 @@ def _(function_arr, latexstr_arr, np, plt, slice_values):
         x_grid, y_grid = np.meshgrid(surface_axis, surface_axis)
     
         surface_values = function(x_grid, y_grid)
-        figure = plt.figure(figsize=(13, 9), constrained_layout=True)
+        figure = plt.figure(figsize=(8, 6), constrained_layout=True)
         grid_spec = figure.add_gridspec(2, 3, height_ratios=[1.25, 1])
         fixed_y_axis = figure.add_subplot(grid_spec[0, 0], projection="3d")
         surface_plot_axis = figure.add_subplot(grid_spec[0, 1], projection="3d")
