@@ -30,10 +30,24 @@ jobs:
           python -m pip install jupyter
           python -m pip install -r requirements.txt
 
-      - name: Convert Marimo note to Jupyter
-        run: >-
-          marimo export ipynb marimo-notes/bivariate_normal_contours.py
-          -o website/index.ipynb --force --include-outputs
+      - name: Convert Marimo notes to Jupyter
+        run: |
+          marimo export ipynb marimo-notes/bivariate_normal_contours.py \
+            -o website/index.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/bernoulli_heatmaps.py \
+            -o website/bernoulli-heatmaps.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/circle_polygons.py \
+            -o website/circle-polygons.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/bivariate_normal_surface.py \
+            -o website/bivariate-normal-surface.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/three_sine_functions.py \
+            -o website/three-sine-functions.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/exponential_difference_quotient.py \
+            -o website/exponential-difference-quotient.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/product_rule_area_decomposition.py \
+            -o website/product-rule-area-decomposition.ipynb --force --include-outputs
+          marimo export ipynb marimo-notes/two_variable_cross_sections.py \
+            -o website/two-variable-cross-sections.ipynb --force --include-outputs
 
       - name: Render and publish
         uses: quarto-dev/quarto-actions/publish@v2

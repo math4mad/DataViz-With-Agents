@@ -3,9 +3,62 @@ project:
   output-dir: _site
   render:
     - index.ipynb
+    - bernoulli-heatmaps.ipynb
+    - circle-polygons.ipynb
+    - bivariate-normal-surface.ipynb
+    - three-sine-functions.ipynb
+    - exponential-difference-quotient.ipynb
+    - product-rule-area-decomposition.ipynb
+    - two-variable-cross-sections.ipynb
 
 website:
   title: DataViz with Agents
+  navbar:
+    left:
+      - text: Probability
+        menu:
+          - href: index.ipynb
+            text: Density contours
+          - href: bernoulli-heatmaps.ipynb
+            text: Bernoulli heatmaps
+          - href: bivariate-normal-surface.ipynb
+            text: Normal surface
+      - text: Calculus
+        menu:
+          - href: circle-polygons.ipynb
+            text: Circle polygons
+          - href: three-sine-functions.ipynb
+            text: Three sine functions
+          - href: exponential-difference-quotient.ipynb
+            text: Difference quotient
+          - href: product-rule-area-decomposition.ipynb
+            text: Product rule areas
+          - href: two-variable-cross-sections.ipynb
+            text: Two-variable cross-sections
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - section: Probability
+        contents:
+          - href: index.ipynb
+            text: Density contours
+          - href: bernoulli-heatmaps.ipynb
+            text: Bernoulli heatmaps
+          - href: bivariate-normal-surface.ipynb
+            text: Normal surface
+      - section: Calculus
+        contents:
+          - href: circle-polygons.ipynb
+            text: Circle polygons
+          - href: three-sine-functions.ipynb
+            text: Three sine functions
+          - href: exponential-difference-quotient.ipynb
+            text: Difference quotient
+          - href: product-rule-area-decomposition.ipynb
+            text: Product rule areas
+          - href: two-variable-cross-sections.ipynb
+            text: Two-variable cross-sections
 
 format:
   html:
