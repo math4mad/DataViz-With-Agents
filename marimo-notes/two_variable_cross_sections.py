@@ -45,12 +45,12 @@ def _(np):
 
     def f1(x, y): return x**2 - y**2
     def f2(x, y): return 1.23**(-(x**2) -(y**2))
-    def f3(x, y): return y**2
+    def f3(x, y): return y**2+0*x
     def f4(x, y) : return 2 + 2*x -y
     def f5(x, y) :return  x + 2*y + 3
     def f6(x, y) :return x**2 + y**2
     def f7(x, y) :return -x**2 - y**2
-    def f8(x, y) : return x**2 
+    def f8(x, y) : return x**2 +0*y
     function_arr=np.array([f1,f2,f3,f4,f5,f6,f7,f8])
     #function_label = r"$f(x, y)=x^2-y^2$"
     x_grid, y_grid = np.meshgrid(surface_axis, surface_axis)
@@ -161,6 +161,20 @@ def _(plot_function):
 def _(plot_function):
     fig6=plot_function(6)
     fig6
+    return
+
+
+@app.cell
+def _(plot_function):
+    fig8=plot_function(2)
+    fig8
+    return
+
+
+@app.cell
+def _(plot_function):
+    fig10=plot_function(7)
+    fig10
     return
 
 
