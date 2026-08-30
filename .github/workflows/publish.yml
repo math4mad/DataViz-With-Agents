@@ -33,11 +33,12 @@ jobs:
       - name: Convert Marimo note to Jupyter
         run: >-
           marimo export ipynb marimo-notes/bivariate_normal_contours.py
-          -o index.ipynb --force --include-outputs
+          -o website/index.ipynb --force --include-outputs
 
       - name: Render and publish
         uses: quarto-dev/quarto-actions/publish@v2
         with:
           target: gh-pages
+          path: website
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

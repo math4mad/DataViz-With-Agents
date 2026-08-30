@@ -1,4 +1,7 @@
 /.quarto/
 /_site/
 /index.ipynb
+/website/.quarto/
+/website/_site/
+/website/index.ipynb
 **/*.quarto_ipynb
